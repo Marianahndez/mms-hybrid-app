@@ -1,0 +1,621 @@
+{
+  "mx": {
+    "cdmx": [
+      "Alvaro Obregon",
+      "Azcapotzalco",
+      "Benito Juarez",
+      "Coyoacan"
+    ],
+    "acapulco": [
+      "Acapulco De Juarez"
+    ],
+    "gdl": [
+      "Guadalajara"
+    ],
+    "mty": [
+      "Monterrey"
+    ],
+    "pue": [
+      "Puebla De Zaragoza"
+    ],
+    "tij": [
+      "Tijuana"
+    ],
+    "leo": [
+      "Leon",
+      "Moroleon"
+    ],
+    "qro": [
+      "Queretaro"
+    ],
+    "mer": [
+      "Merida"
+    ],
+    "cancun": [
+      "Benito Juarez (Cancún)"
+    ],
+    "tol": [
+      "Toluca"
+    ],
+    "slp": [
+      "San Luis Potosi"
+    ],
+    "cul": [
+      "Culiacan"
+    ],
+    "hmo": [
+      "Hermosillo"
+    ],
+    "ver": [
+      "Veracruz"
+    ],
+    "oax": [
+      "Oaxaca De Juarez"
+    ],
+    "chihuahua": [
+      "Chihuahua"
+    ],
+    "ags": [
+      "Aguascalientes"
+    ],
+    "morelia": [
+      "Morelia"
+    ],
+    "tam": [
+      "Tampico"
+    ],
+    "tuxtla": [
+      "Acacoyagua",
+      "Acala",
+      "Acapetahua",
+      "Altamirano"
+    ],
+    "mexicali": [
+      "Mexicali"
+    ],
+    "ensenada": [
+      "Ensenada"
+    ],
+    "la_paz": [
+      "La Paz"
+    ],
+    "los_cabos": [
+      "Los Cabos"
+    ],
+    "campeche": [
+      "Campeche"
+    ],
+    "ciudad_del_carmen": [
+      "Carmen"
+    ],
+    "saltillo": [
+      "Saltillo"
+    ],
+    "torreon": [
+      "Torreon"
+    ],
+    "monclova": [
+      "Monclova"
+    ],
+    "colima": [
+      "Colima"
+    ],
+    "manzanillo": [
+      "Manzanillo"
+    ],
+    "comitan": [
+      "Comitan De Dominguez",
+      "Ixtacomitan"
+    ],
+    "tapachula": [
+      "Acacoyagua",
+      "Acala",
+      "Acapetahua",
+      "Altamirano"
+    ],
+    "juarez": [
+      "Juarez"
+    ],
+    "delicias": [
+      "Delicias"
+    ],
+    "durango": [
+      "Durango"
+    ],
+    "gomez_palacio": [
+      "Gomez Palacio"
+    ],
+    "irapuato": [
+      "Irapuato"
+    ],
+    "celaya": [
+      "Celaya"
+    ],
+    "salamanca": [
+      "Salamanca"
+    ],
+    "chilpancingo": [
+      "Chilpancingo De Los Bravo"
+    ],
+    "iguala": [
+      "Iguala De La Independencia",
+      "Igualapa"
+    ],
+    "pachuca": [
+      "Pachuca De Soto"
+    ],
+    "tula": [
+      "Tula De Allende"
+    ],
+    "puerto_vallarta": [
+      "Puerto Vallarta"
+    ],
+    "zapopan": [
+      "Zapopan"
+    ],
+    "tlajomulco": [
+      "Tlajomulco De Zuã±Iga"
+    ],
+    "ecatepec": [
+      "Ecatepec De Morelos"
+    ],
+    "naucalpan": [
+      "Naucalpan De Juarez"
+    ],
+    "tlalnepantla": [
+      "Tlalnepantla De Baz"
+    ],
+    "zamora": [
+      "Gabriel Zamora",
+      "Zamora"
+    ],
+    "uruapan": [
+      "Uruapan"
+    ],
+    "cuernavaca": [
+      "Cuernavaca"
+    ],
+    "jiutepec": [
+      "Jiutepec"
+    ],
+    "tepic": [
+      "Tepic"
+    ],
+    "bahia_banderas": [
+      "Bahia De Banderas"
+    ],
+    "guadalupe_nl": [
+      "Guadalupe"
+    ],
+    "san_nicolas": [
+      "San Nicolas De Los Garza"
+    ],
+    "apodaca": [
+      "Apodaca"
+    ],
+    "oaxaca_juarez": [
+      "Oaxaca De Juarez"
+    ],
+    "salina_cruz": [
+      "Salina Cruz"
+    ],
+    "tehuantepec": [
+      "Santo Domingo Tehuantepec"
+    ],
+    "tehuacan": [
+      "Tehuacan"
+    ],
+    "san_martin_texmelucan": [
+      "San Martin Texmelucan"
+    ],
+    "playa_del_carmen": [
+      "Benito Juarez (Cancún)",
+      "Cozumel",
+      "Felipe Carrillo Puerto",
+      "Isla Mujeres"
+    ],
+    "cozumel": [
+      "Cozumel"
+    ],
+    "chetumal": [
+      "Benito Juarez (Cancún)",
+      "Cozumel",
+      "Felipe Carrillo Puerto",
+      "Isla Mujeres"
+    ],
+    "soledad_slp": [
+      "Soledad De Graciano Sanchez"
+    ],
+    "matehuala": [
+      "Matehuala"
+    ],
+    "mazatlan": [
+      "Mazatlan"
+    ],
+    "los_mochis": [
+      "Ahome",
+      "Angostura",
+      "Badiraguato",
+      "Choix"
+    ],
+    "obregon": [
+      "Aconchi",
+      "Agua Prieta",
+      "Alamos",
+      "Altar"
+    ],
+    "nogales": [
+      "Nogales"
+    ],
+    "villahermosa": [
+      "Balancan",
+      "Cardenas",
+      "Centla",
+      "Centro"
+    ],
+    "cardenas_tab": [
+      "Cardenas"
+    ],
+    "reynosa": [
+      "Reynosa"
+    ],
+    "matamoros": [
+      "Matamoros"
+    ],
+    "nuevo_laredo": [
+      "Nuevo Laredo"
+    ],
+    "ciudad_victoria": [
+      "Victoria"
+    ],
+    "tlaxcala": [],
+    "apizaco": [],
+    "xalapa": [
+      "Xalapa"
+    ],
+    "coatzacoalcos": [
+      "Coatzacoalcos"
+    ],
+    "poza_rica": [
+      "Poza Rica De Hidalgo"
+    ],
+    "valles": [
+      "Ciudad Valles"
+    ],
+    "valladolid": [
+      "Valladolid"
+    ],
+    "zacatecas": [
+      "Zacatecas"
+    ],
+    "fresnillo": [
+      "Fresnillo"
+    ]
+  },
+  "usa": {
+    "nyc": [
+      "New York"
+    ],
+    "la": [
+      "Los Angeles"
+    ],
+    "chi": [
+      "Cook"
+    ],
+    "hou": [
+      "Harris",
+      "Fort Bend"
+    ],
+    "phx": [
+      "Maricopa"
+    ],
+    "phi": [
+      "Delaware",
+      "Philadelphia"
+    ],
+    "sa": [
+      "Comal",
+      "Bexar"
+    ],
+    "sd": [
+      "San Diego"
+    ],
+    "dal": [
+      "Collin",
+      "Dallas"
+    ],
+    "sj": [
+      "Santa Clara"
+    ],
+    "aus": [
+      "Travis",
+      "Hays",
+      "Williamson"
+    ],
+    "jax": [
+      "Duval",
+      "Saint Johns"
+    ],
+    "sf": [
+      "San Mateo",
+      "San Francisco"
+    ],
+    "clt": [
+      "Mecklenburg"
+    ],
+    "sea": [
+      "King"
+    ],
+    "den": [
+      "Arapahoe",
+      "Denver",
+      "Adams",
+      "Jefferson"
+    ],
+    "mia": [
+      "Miami-Dade"
+    ],
+    "atl": [
+      "Dekalb",
+      "Fulton",
+      "Cobb"
+    ],
+    "bos": [
+      "Suffolk"
+    ],
+    "lv": [
+      "Clark"
+    ],
+    "el_paso": [
+      "El Paso"
+    ],
+    "fort_worth": [
+      "Tarrant"
+    ],
+    "arlington": [
+      "Tarrant"
+    ],
+    "orlando": [
+      "Brevard",
+      "Orange"
+    ],
+    "tampa": [
+      "Hillsborough"
+    ],
+    "st_petersburg": [],
+    "new_orleans": [
+      "Jefferson",
+      "Orleans"
+    ],
+    "baton_rouge": [
+      "East Baton Rouge"
+    ],
+    "nashville": [
+      "Davidson"
+    ],
+    "memphis": [
+      "Shelby"
+    ],
+    "knoxville": [
+      "Knox"
+    ],
+    "louisville": [
+      "Jefferson"
+    ],
+    "lexington": [
+      "Fayette"
+    ],
+    "charleston_sc": [
+      "Charleston",
+      "Berkeley"
+    ],
+    "columbia_sc": [
+      "Lexington",
+      "Richland"
+    ],
+    "raleigh": [
+      "Wake"
+    ],
+    "greensboro": [
+      "Guilford"
+    ],
+    "durham": [
+      "Durham"
+    ],
+    "richmond": [
+      "Henrico",
+      "Richmond City",
+      "Chesterfield"
+    ],
+    "virginia_beach": [
+      "Virginia Beach City"
+    ],
+    "norfolk": [
+      "Norfolk City"
+    ],
+    "washington": [
+      "District Of Columbia"
+    ],
+    "baltimore": [
+      "Anne Arundel",
+      "Baltimore",
+      "Baltimore City"
+    ],
+    "pittsburgh": [
+      "Allegheny"
+    ],
+    "buffalo": [
+      "Erie"
+    ],
+    "rochester": [
+      "Monroe"
+    ],
+    "albany": [
+      "Albany"
+    ],
+    "newark": [
+      "Essex"
+    ],
+    "jersey_city": [
+      "Hudson"
+    ],
+    "trenton": [
+      "Mercer",
+      "Burlington"
+    ],
+    "hartford": [
+      "Hartford"
+    ],
+    "new_haven": [
+      "New Haven"
+    ],
+    "providence": [
+      "Providence"
+    ],
+    "burlington": [
+      "Chittenden"
+    ],
+    "portland_me": [
+      "Cumberland"
+    ],
+    "manchester_nh": [
+      "Hillsborough"
+    ],
+    "detroit": [
+      "Wayne"
+    ],
+    "grand_rapids": [
+      "Kent"
+    ],
+    "lansing": [
+      "Eaton",
+      "Clinton",
+      "Ingham"
+    ],
+    "columbus": [
+      "Delaware",
+      "Franklin"
+    ],
+    "cleveland": [
+      "Cuyahoga"
+    ],
+    "cincinnati": [
+      "Clermont",
+      "Hamilton"
+    ],
+    "toledo": [
+      "Lucas",
+      "Wood"
+    ],
+    "indianapolis": [
+      "Marion",
+      "Hamilton"
+    ],
+    "fort_wayne": [
+      "Allen"
+    ],
+    "madison": [
+      "Dane"
+    ],
+    "milwaukee": [
+      "Milwaukee"
+    ],
+    "minneapolis": [
+      "Hennepin",
+      "Anoka"
+    ],
+    "st_paul": [],
+    "st_louis": [],
+    "kansas_city": [
+      "Clay",
+      "Platte",
+      "Jackson"
+    ],
+    "omaha": [
+      "Douglas",
+      "Sarpy"
+    ],
+    "lincoln": [
+      "Lancaster"
+    ],
+    "des_moines": [
+      "Polk"
+    ],
+    "wichita": [
+      "Sedgwick"
+    ],
+    "oklahoma_city": [
+      "Cleveland",
+      "Oklahoma"
+    ],
+    "tulsa": [
+      "Tulsa",
+      "Creek"
+    ],
+    "albuquerque": [
+      "Bernalillo"
+    ],
+    "santa_fe": [
+      "Santa Fe"
+    ],
+    "salt_lake_city": [
+      "Salt Lake"
+    ],
+    "provo": [
+      "Utah"
+    ],
+    "boise": [
+      "Ada"
+    ],
+    "spokane": [
+      "Spokane"
+    ],
+    "portland_or": [
+      "Multnomah",
+      "Clackamas",
+      "Washington"
+    ],
+    "eugene": [
+      "Lane"
+    ],
+    "sacramento": [
+      "Sacramento"
+    ],
+    "fresno": [
+      "Fresno"
+    ],
+    "oakland": [
+      "Alameda"
+    ],
+    "anaheim": [
+      "Orange"
+    ],
+    "san_bernardino": [
+      "San Bernardino"
+    ],
+    "riverside": [
+      "Riverside"
+    ],
+    "mesa": [
+      "Maricopa"
+    ],
+    "tucson": [
+      "Pima"
+    ],
+    "reno": [
+      "Washoe"
+    ],
+    "henderson": [
+      "Clark"
+    ],
+    "colorado_springs": [
+      "El Paso"
+    ],
+    "anchorage": [
+      "Anchorage"
+    ],
+    "honolulu": [
+      "Honolulu"
+    ]
+  }
+}

@@ -48,3 +48,39 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+Run android build
+eas build --platform android --profile production
+
+Run ios build
+eas build --platform ios --profile production
+eas submit --platform ios
+
+## Cambio de contraseña (Firebase Console)
+
+La app usa **Firebase Authentication** con `reauthenticateWithCredential` + `updatePassword` (ver `services/authChangePassword.ts`). Solo aplica a usuarios que iniciaron sesión con **Correo / contraseña**.
+
+### Pasos en Firebase Console
+
+1. **Habilitar Email/Password**
+   - Entra a [Firebase Console](https://console.firebase.google.com) → tu proyecto → **Authentication** → pestaña **Sign-in method**.
+   - En **Proveedores**, abre **Correo electrónico/contraseña** (Email/Password).
+   - Activa la primera opción (**Correo electrónico/contraseña**) y guarda.  
+   - La segunda opción (“Enlace por correo…”) es opcional y no es necesaria para el cambio de contraseña en la app.
+
+2. **Dominios autorizados** (sobre todo en web / enlaces de correo)
+   - En **Authentication** → **Settings** → **Authorized domains**, asegúrate de tener `localhost` y los dominios donde despliegas la app si usas flujos por correo.
+
+3. **Política de contraseñas**
+   - En el plan estándar, Firebase exige **mínimo 6 caracteres** para la nueva contraseña.  
+   - Reglas más estrictas (complejidad, longitud) requieren **Identity Platform** (Google Cloud), no el Auth clásico.
+
+4. **Usuarios que solo usan Google (u otro proveedor)**
+   - No tienen proveedor `password` en el mismo usuario: el botón **Cambiar contraseña** mostrará un mensaje indicando que solo aplica a inicio con correo y contraseña.  
+   - Para esos usuarios el cambio de acceso se gestiona desde el proveedor (p. ej. cuenta de Google).
+
+5. **Probar en desarrollo**
+   - Crea un usuario con correo y contraseña en la app o en Console → **Authentication** → **Users** → **Add user**.
+   - En Perfil → **Cambiar contraseña**: contraseña actual correcta y nueva contraseña (≥ 6 caracteres).
+
+Si aparece **“requires-recent-login”** al borrar cuenta u otras operaciones sensibles, el usuario debe volver a iniciar sesión; el flujo de cambio de contraseña ya incluye reautenticación con la contraseña actual.
